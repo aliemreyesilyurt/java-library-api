@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/library_db
+    username: library_user
+    password: library_password
+  jpa:
+    show-sql: true
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.springframework.security: debug
+application:
+  security:
+    jwt:
+      issuer: library-management-api
+      access-token-expiration: 15m
+      refresh-token-expiration: 14d
